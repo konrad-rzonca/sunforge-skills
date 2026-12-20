@@ -30,7 +30,7 @@ Claude Code, as a plugin:
 claude plugin install sun-forge --marketplace konrad-rzonca/sunforge-skills --scope project
 ```
 
-Gemini CLI, as an extension:
+Gemini CLI, as an extension, which it installs for every project:
 
 ```
 gemini extensions install https://github.com/konrad-rzonca/sunforge-skills
