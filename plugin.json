@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sun-forge",
+  "version": "1.0.0",
+  "description": "Work with Sun Forge in a Unity project: bake 3D models into 2D sprite prefabs, set up and tune a scene's lighting, and move a 3D or 2D game onto Sun Forge. Needs the paid Sun Forge packages from the Unity Asset Store.",
+  "author": { "name": "Konrad Rzonca" },
+  "homepage": "https://sunforgetools.com",
+  "repository": "https://github.com/konrad-rzonca/sunforge-skills",
+  "license": "MIT",
+  "keywords": ["unity", "sprites", "sprite-sheet", "2d-lighting", "urp", "3d-to-2d", "game-development"]
+}
