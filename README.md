@@ -4,7 +4,7 @@ One skill, `sun-forge`, in the Agent Skills format. It teaches a coding agent to
 
 With the skill, your agent bakes models, lights scenes, tunes lighting styles, sets up sprites you drew, finds what is wrong, moves a 3D game to 2D, and moves a 2D game onto Sun Forge 2D Lighting. It tells you the few steps that need your click.
 
-The skill needs Sun Forge in your Unity project. Sun Forge is a paid asset on the [Unity Asset Store](https://assetstore.unity.com/packages/tools/sun-forge-real-time-2d-lighting-and-shadows-3d-to-2d-sprite-sheet-baker-1675437). In a project without it, the skill says so and stops.
+The skill needs Sun Forge in your Unity project, from the [Unity Asset Store](https://assetstore.unity.com/packages/tools/sun-forge-real-time-2d-lighting-and-shadows-3d-to-2d-sprite-sheet-baker-1675437). In a project without it, the skill says so and stops.
 
 ## Install
 

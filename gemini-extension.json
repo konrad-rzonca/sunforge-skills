@@ -1,5 +1,5 @@
 {
   "name": "sun-forge",
   "version": "1.0.0",
-  "description": "Work with Sun Forge in a Unity project: bake 3D models into 2D sprite prefabs, set up and tune a scene's lighting, and move a 3D or 2D game onto Sun Forge. Needs the paid Sun Forge packages from the Unity Asset Store."
+  "description": "Work with Sun Forge in a Unity project: bake 3D models into 2D sprite prefabs, set up and tune a scene's lighting, and move a 3D or 2D game onto Sun Forge. Needs the Sun Forge packages from the Unity Asset Store."
 }
